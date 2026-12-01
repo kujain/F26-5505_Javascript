@@ -269,7 +269,7 @@ ReactDOM.render(
 
 Download the reference files here: https://github.com/kujain/F26-5505_Javascript/blob/main/class-roster-2026-boileterplate-files.zip
 
-Use code from here:https://github.com/kujain/F26-5505_Javascript/blob/main/class%2014%20-%20notes.md
+Use code from here: https://github.com/kujain/F26-5505_Javascript/blob/main/class%2014%20-%20notes.md
 
 
 ## BACKEND
