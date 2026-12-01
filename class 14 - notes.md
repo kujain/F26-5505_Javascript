@@ -267,9 +267,9 @@ ReactDOM.render(
 - Will use React components and Routers
 - Uses JSON file as a DB but can be modified in backend code to use MondoDB instead
 
-Download the reference files here: https://github.com/kujain/S26-5505_Javascript/blob/main/class-roster-2026-boileterplate-files.zip
+Download the reference files here: https://github.com/kujain/F26-5505_Javascript/blob/main/class-roster-2026-boileterplate-files.zip
 
-Use code from here:[[[https://github.com/kujain/S23-5505_Javascript/blob/main/Class%2013%20Notes.md]([https://github.com/kujain/S26-5505_Javascript/blob/main/class%2013%20notes.md](https://github.com/kujain/S26-5505_Javascript/blob/main/class%2013%20notes.md))](https://github.com/kujain/F25-5505_Javascript/blob/main/class%2013%20notes.md)](https://github.com/kujain/S26-5505_Javascript/blob/main/class%2013%20notes.md)
+Use code from here:https://github.com/kujain/F26-5505_Javascript/blob/main/class%2014%20-%20notes.md
 
 
 ## BACKEND
